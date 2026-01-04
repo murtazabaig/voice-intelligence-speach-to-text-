@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Start Guide - Voice Intelligence</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            padding-bottom: 4.5rem;
+        }
+
+        .container {
+            max-width: 600px;
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 1.5rem;
+            font-size: 2.5rem;
+        }
+
+        h2 {
+            color: #333;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .btn-container {
+            display: flex;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-secondary {
+            background: #f0f0f0;
+            color: #333;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .feature-list {
+            list-style: none;
+            margin: 1rem 0;
+        }
+
+        .feature-list li {
+            padding: 0.75rem 0;
+            padding-left: 2rem;
+            position: relative;
+            color: #555;
+        }
+
+        .feature-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .note {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border-radius: 5px;
+        }
+
+        .note strong {
+            color: #856404;
+        }
+
+        .page-footer {
+            position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.9);
+            color: #666;
+            text-align: center;
+            font-size: 0.9rem;
+            padding: 0.9rem 1rem;
+            box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.15);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🎤 Voice Intelligence</h1>
+        <p><strong>Welcome to your NLP Project!</strong></p>
+        <p>This web application demonstrates advanced Natural Language Processing with Speech to Text and Text to Speech
+            capabilities.</p>
+
+        <div class="btn-container">
+            <a href="index.html" class="btn btn-primary">Open Home Page</a>
+            <a href="project.html" class="btn btn-secondary">Try Demo</a>
+        </div>
+
+        <h2>📋 Quick Start</h2>
+        <ul class="feature-list">
+            <li>Click "Open Home Page" to view the project overview</li>
+            <li>Click "Try Demo" to test Speech to Text and Text to Speech</li>
+            <li>Allow microphone access when prompted for Speech to Text</li>
+            <li>Use Chrome, Edge, or Safari for best compatibility</li>
+        </ul>
+
+        <h2>✨ Features</h2>
+        <ul class="feature-list">
+            <li>Real-time Speech Recognition</li>
+            <li>Natural Text-to-Speech Synthesis</li>
+            <li>Multiple Voice Options</li>
+            <li>Adjustable Speed & Pitch</li>
+            <li>Privacy-Focused (Browser-Only Processing)</li>
+        </ul>
+
+        <div class="note">
+            <strong>Note:</strong> Speech to Text requires Chrome, Edge, or Safari. Firefox does not support the Web
+            Speech API for speech recognition.
+        </div>
+
+
+    </div>
+    <footer class="page-footer">Powered by Bitfusion Lab</footer>
+</body>
+
+</html>
